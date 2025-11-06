@@ -1,0 +1,230 @@
+/* Lavender Gradient Portfolio – by Varsha */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #f9f3ff, #fefbff);
+  color: #2e2e2e;
+}
+
+/* ===== Navigation ===== */
+header {
+  background: linear-gradient(90deg, #7b2ff7, #9f44d3, #c471ed);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #ffebf9;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffebf9;
+  text-shadow: 0 0 10px #ffbdf9;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #a26bf2, #d8b4fe, #e3c8ff);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  margin-bottom: 20px;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero span {
+  color: #fff3ff;
+}
+
+.hero h2 {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  max-width: 700px;
+  font-size: 17px;
+  color: #fefefe;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #fff;
+  color: #7b2ff7;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e1b5ff;
+  color: #5a00b8;
+  transform: scale(1.05);
+}
+
+/* ===== Sections ===== */
+.section {
+  width: 85%;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 32px;
+  color: #6a11cb;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.section h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #d8b4fe;
+  display: block;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+.section p {
+  color: #444;
+  font-size: 17px;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* ===== Skills ===== */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.skill {
+  background: #fff;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+  color: #7b2ff7;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(123, 47, 247, 0.3);
+}
+
+/* ===== Projects ===== */
+.project-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: #fff;
+  width: 300px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(162, 107, 242, 0.4);
+}
+
+.project-card h3 {
+  color: #7b2ff7;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+/* ===== Contact ===== */
+.contact-info {
+  margin-top: 20px;
+}
+
+.contact-info a {
+  color: #7b2ff7;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  color: #c471ed;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: linear-gradient(90deg, #7b2ff7, #9f44d3, #c471ed);
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+  font-size: 14px;
+}
